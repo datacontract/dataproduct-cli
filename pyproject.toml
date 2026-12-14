@@ -50,7 +50,7 @@ dev = [
   "pytest",
   "pytest-xdist",
   "ruff==0.16.10",
-  "pre-commit>=3.7.1,<4.7.0",
+  "pre-commit>=3.7.1,<4.8.0",
 ]
 
 [project.urls]
